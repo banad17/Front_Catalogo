@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arma tu Outfit</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header>
+        <a href="index.html">Volver a la página principal</a>
+    </header>
+
+    <div class="interfaz-outfit">
+        <h2>Arma tu Outfit</h2>
+
+        <div class="outfit-container">
+            <!-- Sección de Chaquetas -->
+            <div class="outfit-row">
+                <span class="arrow-left" onclick="cambiarPrenda('chaquetas', -1)">&#8249;</span>
+                <div class="item">
+                    <img class="imagen-prenda" src="img/CHAQUETA-unfinished-legacy-REBIRT-blanca-jpg.avif" alt="Chaqueta 1" onmouseover="this.src='img/CHAQUETA-unfinished-legacy-REBIRT-blanca-2-jpg.avif'" onmouseout="this.src='img/CHAQUETA-unfinished-legacy-REBIRT-blanca-jpg.avif'">
+                    <p class="nombre-prenda">Chaqueta Unfinished Legacy Universal Varisty Negra</p>
+                </div>
+                <span class="arrow-right" onclick="cambiarPrenda('chaquetas', 1)">&#8250;</span>
+            </div>
+            <!-- Sección de Polerones -->
+            <div class="outfit-row">
+                <span class="arrow-left" onclick="cambiarPrenda('polerones', -1)">&#8249;</span>
+                <div class="item">
+                    <img class="imagen-prenda" src="poleron1.jpg" alt="Poleron 1" onmouseover="this.src='poleron1-hover.jpg'" onmouseout="this.src='poleron1.jpg'">
+                    <p class="nombre-prenda">Polerón 1</p>
+                </div>
+                <span class="arrow-right" onclick="cambiarPrenda('polerones', 1)">&#8250;</span>
+            </div>
+        
+            <!-- Sección de Poleras -->
+            <div class="outfit-row">
+                <span class="arrow-left" onclick="cambiarPrenda('poleras', -1)">&#8249;</span>
+                <div class="item">
+                    <img class="imagen-prenda" src="polera1.jpg" alt="Polera 1" onmouseover="this.src='polera1-hover.jpg'" onmouseout="this.src='polera1.jpg'">
+                    <p class="nombre-prenda">Polera 1</p>
+                </div>
+                <span class="arrow-right" onclick="cambiarPrenda('poleras', 1)">&#8250;</span>
+            </div>
+        
+            <!-- Sección de Pantalones -->
+            <div class="outfit-row">
+                <span class="arrow-left" onclick="cambiarPrenda('pantalones', -1)">&#8249;</span>
+                <div class="item">
+                    <img class="imagen-prenda" src="pantalon1.jpg" alt="Pantalón 1" onmouseover="this.src='pantalon1-hover.jpg'" onmouseout="this.src='pantalon1.jpg'">
+                    <p class="nombre-prenda">Pantalón 1</p>
+                </div>
+                <span class="arrow-right" onclick="cambiarPrenda('pantalones', 1)">&#8250;</span>
+            </div>
+        
+            <!-- Sección de Zapatillas -->
+            <div class="outfit-row">
+                <span class="arrow-left" onclick="cambiarPrenda('zapatillas', -1)">&#8249;</span>
+                <div class="item">
+                    <img class="imagen-prenda" src="zapatilla1.jpg" alt="Zapatilla 1" onmouseover="this.src='zapatilla1-hover.jpg'" onmouseout="this.src='zapatilla1.jpg'">
+                    <p class="nombre-prenda">Zapatilla 1</p>
+                </div>
+                <span class="arrow-right" onclick="cambiarPrenda('zapatillas', 1)">&#8250;</span>
+            </div>
+        
+            <!-- Sección de Accesorios -->
+            <div class="outfit-row accessory-item">
+                <span class="arrow-left" onclick="cambiarPrenda('accesorios', -1)">&#8249;</span>
+                <div class="item">
+                    <img class="imagen-prenda" src="accesorio1.jpg" alt="Accesorio 1" onmouseover="this.src='accesorio1-hover.jpg'" onmouseout="this.src='accesorio1.jpg'">
+                    <p class="nombre-prenda">Accesorio 1</p>
+                </div>
+                <span class="arrow-right" onclick="cambiarPrenda('accesorios', 1)">&#8250;</span>
+            </div>
+        </div>
+    <script src="outfit.js"></script>
+</body>
+</html>

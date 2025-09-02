@@ -1,0 +1,162 @@
+/* Estilos generales */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Título central */
+.titulo-central {
+    font-size: 24px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Estilos para la interfaz principal */
+.interfaz-principal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 100px;
+}
+.opcion p {
+    font-size: 18px;
+    font-weight: bold;
+    color: #bc98f3;
+    background-color: #d3bcf6;
+    border: 2px solid #bc98f3;
+    border-radius: 20px;
+    padding: 10px 20px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.opcion p:hover {
+    background-color: #a87bd0;
+    color: #fff;
+}
+/* Estilo del catálogo */
+.catalogo {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    justify-content: center;
+    margin: 20px;
+    width: 80%;
+}
+
+/* Recipientes de prendas de tamaño uniforme */
+.prenda {
+    width: 200px;
+    height: auto; /* Ajustar automáticamente la altura */
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    overflow: hidden; /* Asegurar que el contenido no se desborde */
+}
+.imagen-prenda {
+    width: 100%;
+    height: auto; /* Mantener la proporción de la imagen */
+    object-fit: cover; /* Asegurar que la imagen cubra el área del contenedor */
+}
+
+.nombre-prenda, .precio-prenda {
+    margin: 0;
+    font-size: 14px; /* Ajustar el tamaño de fuente si es necesario */
+}
+
+
+/* Ajustar tamaño de fuente dinámicamente */
+.nombre-prenda {
+    font-size: clamp(12px, 2vw, 14px); /* Ajusta el tamaño de la fuente entre 12px y 14px basado en el ancho de la ventana */
+    line-height: 1.2;
+    margin-bottom: 5px;
+}
+
+.precio-prenda {
+    font-size: clamp(14px, 2.5vw, 16px); /* Ajusta el tamaño de la fuente entre 14px y 16px basado en el ancho de la ventana */
+    line-height: 1.2;
+    margin-top: 5px;
+}
+
+/* Estilo para la barra de búsqueda y filtros */
+.barra-busqueda, .filtros {
+    margin: 20px;
+    text-align: center;
+    
+}
+
+input[type="text"], select {
+    border: 2px solid #a87bd0;
+    border-radius: 20px;
+    padding: 10px;
+    font-size: 16px;
+    margin-right: 10px;
+    background-color: #d3bcf6;
+}
+
+input[type="text"] {
+    width: 200px;
+    outline: none;
+}
+
+
+/* Estilos para la selección de orden */
+select {
+    border: 2px solid #a87bd0;
+    border-radius: 20px;
+    padding: 10px;
+    font-size: 16px;
+    margin: 0 10px;
+    background-color: #d3bcf6;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilos de hover para la prenda */
+.prenda:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 6px 8px rgba(0, 0, 0, 0.2);
+}
+/* Estilo para el botón "Ver más detalles" */
+.ver-mas-detalles {
+    background-color: #bc98f3; /* Color de fondo */
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 11px;
+    bottom: 5px; /* Ajustar a 10px del borde inferior del contenedor */
+    align-self: center; /* Centrar horizontalmente */
+}
+.ver-mas-detalles:hover {
+    background-color: #a87bd0;
+}
+
+/* Estilo para el botón de volver a la página principal */
+header a {
+    text-decoration: none;
+    font-size: 16px;
+    border: 2px solid #a87bd0;
+    border-radius: 20px;
+    padding: 10px 20px;
+    background-color: #d3bcf6;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+header a:hover {
+    background-color: #bc98f3;
+    color: #fff;
+}

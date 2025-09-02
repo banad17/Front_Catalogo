@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Prendas</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <a href="index.html">Volver a la página principal</a>
+    </header>
+
+    <div class="barra-busqueda">
+        <input type="text" id="buscar-prenda" placeholder="Buscar prenda...">
+    </div>
+    
+
+    <div class="filtros">
+        <label for="filtro-tipo">Filtrar por tipo:</label>
+        <select id="filtro-tipo" onchange="filtrarPrendas()">
+            <option value="todos">Todos</option>
+            <option value="acc">Accesorios</option>
+            <option value="C">Chaquetas</option>
+            <option value="p">Poleras</option>
+            <option value="pol">Polerones</option>
+            <option value="pant">Pantalones</option>
+            <option value="z">Zapatillas</option>
+        </select>
+        <label for="orden">Orden:</label>
+        <select id="orden">
+            <option value="nombre">Alfabéticamente</option>
+            <option value="precio-asc">Precio de menor a mayor</option>
+            <option value="precio-desc">Precio de mayor a menor</option>
+        </select>
+    </div>
+
+    <div class="catalogo">
+    <div class="prenda" data-tipo="C">
+        <img src="img/CHAQUETA-unfinished-legacy-REBIRT-blanca-jpg.avif"
+             alt="Prenda 1" 
+             class="imagen-prenda" 
+             onmouseover="cambiarImagen(this, 'img/CHAQUETA-unfinished-legacy-REBIRT-blanca-2-jpg.avif')" 
+             onmouseout="cambiarImagen(this, 'img/CHAQUETA-unfinished-legacy-REBIRT-blanca-jpg.avif')">
+             <h3 class="nombre-prenda">Chaqueta Unfinished Legacy Negra</h3>
+             <p class="precio-prenda">$289.990</p>
+             <a href="https://artmob.cl/shop/chaqueta-unfinished-legacy-universal-varisty-negra/" class="ver-mas-detalles">Ver más detalles</a>
+    </div>
+    <div class="prenda" data-tipo="C">
+        <img src="img/chaqueta-huf-contrast-nylon-negro-2.jpg"
+             alt="Prenda 2" 
+             class="imagen-prenda" 
+             onmouseover="cambiarImagen(this, 'img/chaqueta-huf-contrast-nylon-negro-3.jpg')" 
+             onmouseout="cambiarImagen(this, 'img/chaqueta-huf-contrast-nylon-negro-2.jpg')">
+             <h3 class="nombre-prenda">Chaqueta HUF Contrast Nylon Negra</h3>
+             <p class="precio-prenda">$79.990</p>
+             <a href="https://artmob.cl/shop/chaqueta-huf-contrast-nylon-negra/" class="ver-mas-detalles">Ver más detalles</a>
+    </div>
+    <div class="prenda" data-tipo="z">
+        <img src="img/z-Response.jpg"
+             alt="Prenda 3" 
+             class="imagen-prenda" 
+             onmouseover="cambiarImagen(this, 'img/z-Response-2.jpg')" 
+             onmouseout="cambiarImagen(this, 'img/z-Response.jpg')">
+             <h3 class="nombre-prenda">Response Cl Zapatillas adidas Hombre Gris/Blanco</h3>
+             <p class="precio-prenda">$119.990</p>
+             <a href="https://bold.cl/Calzado/Calzado-Hombre/Zapatillas-Hombre/Response-Cl-Zapatillas-adidas-Hombre-Gris-Blanco/p/ADGZ1561" class="ver-mas-detalles">Ver más detalles</a>
+    </div>
+    <div class="prenda" data-tipo="z">
+        <img src="img/z-adi2000.jpg"
+             alt="Prenda 4" 
+             class="imagen-prenda" 
+             onmouseover="cambiarImagen(this, 'img/z-adi2000-2.jpg')" 
+             onmouseout="cambiarImagen(this, 'img/z-adi2000.jpg')">
+             <h3 class="nombre-prenda">Adi2000 Zapatillas adidas Hombre Blanco/Negro</h3>
+             <p class="precio-prenda">$89.990</p>
+             <a href="https://bold.cl/Calzado/Calzado-Hombre/Zapatillas-Hombre/Adi2000-Zapatillas-adidas-Hombre-Blanco-Negro/p/ADHQ8697" class="ver-mas-detalles">Ver más detalles</a>
+    </div>
+    <div class="prenda" data-tipo="z">
+        <img src="img/Air-Max-1-Patta-Maroon.jpg"
+             alt="Prenda 5" 
+             class="imagen-prenda" 
+             onmouseover="cambiarImagen(this, 'img/z-airmax.jpg')" 
+             onmouseout="cambiarImagen(this, 'img/Air-Max-1-Patta-Maroon.jpg')">
+             <h3 class="nombre-prenda">Zapatilla Nike Air Max 1 Patta Waves Rush Maroon</h3>
+             <p class="precio-prenda">$179.990</p>
+             <a href="https://artmob.cl/shop/zapatilla-nike-air-max-1-patta-waves-rush-maroon/" class="ver-mas-detalles">Ver más detalles</a>
+    </div>
+    <div class="prenda" data-tipo="z">
+        <img src="img/OSIRIS-D3-NEGRA-BLANCO.png"
+             alt="Prenda 6" 
+             class="imagen-prenda" 
+             onmouseover="cambiarImagen(this, 'img/OSIRIS-D3-NEGRA-BLANCO.png')" 
+             onmouseout="cambiarImagen(this, 'img/OSIRIS-D3-NEGRA-BLANCO.png')">
+             <h3 class="nombre-prenda">Zapatilla Osiris D3 2001 Black White</h3>
+             <p class="precio-prenda">$149.990</p>
+             <a href="https://artmob.cl/shop/zapatilla-osiris-d3-2001-black-white/" class="ver-mas-detalles">Ver más detalles</a>
+    </div>
+    <div class="prenda" data-tipo="C">
+        <img src="img/sweater-dime-classic-logo-beige-jpg.avif"
+             alt="Prenda 7" 
+             class="imagen-prenda" 
+             onmouseover="cambiarImagen(this, 'img/sweater-dime-beige-jpg.avif')" 
+             onmouseout="cambiarImagen(this, 'img/sweater-dime-classic-logo-beige-jpg.avif')">
+             <h3 class="nombre-prenda">Sweater Dime Wave Knit Beige</h3>
+             <p class="precio-prenda">$89.990</p>
+             <a href="https://artmob.cl/shop/sweater-dime-wave-knit-beige/" class="ver-mas-detalles">Ver más detalles</a>
+    </div>
+    <div class="prenda" data-tipo="p">
+        <img src="img/p-fresh-negra.webp"
+             alt="Prenda 8" 
+             class="imagen-prenda" 
+             onmouseover="cambiarImagen(this, 'img/p-fresh-negra-2.webp')" 
+             onmouseout="cambiarImagen(this, 'img/p-fresh-negra.webp')">
+             <h3 class="nombre-prenda">Polera cairo star negro vintage</h3>
+             <p class="precio-prenda">$30.000</p>
+             <a href="https://www.freshbrand.cl/products/polera-cairo-star-oversize-heavyweight%C2%AE-negro-vintage" class="ver-mas-detalles">Ver más detalles</a>
+    </div>
+    <div class="prenda" data-tipo="p">
+        <img src="img/polera-corteiz-all-starz-euro-negro.png" width="200px" height="auto"
+             alt="Prenda 9">
+             <h3 class="nombre-prenda">Polera Corteiz Allstarz Euros Negra</h3>
+             <p class="precio-prenda">$89.990</p>
+             <a href="https://artmob.cl/shop/polera-corteiz-allstarz-euros-negra/" class="ver-mas-detalles">Ver más detalles</a>
+    </div>
+    <div class="prenda" data-tipo="p">
+        <img src="img/polera-spike-tee-red-1.png"
+             alt="Prenda 10" 
+             class="imagen-prenda" 
+             onmouseover="cambiarImagen(this, 'img/polera-spike-tee-red-2.png')" 
+             onmouseout="cambiarImagen(this, 'img/polera-spike-tee-red-1.png')">
+             <h3 class="nombre-prenda">Polera VSA Spike Tee Red</h3>
+             <p class="precio-prenda">$26.990</p>
+             <a href="https://artmob.cl/shop/polera-vsa-spike-tee-red/" class="ver-mas-detalles">Ver más detalles</a>
+    </div>
+    <div class="prenda" data-tipo="p">
+        <img src="img/polera-unfinished-legacy-university-1-jpg.avif"
+             alt="Prenda 11" 
+             class="imagen-prenda" 
+             onmouseover="cambiarImagen(this, 'img/newarrivals2.webp')" 
+             onmouseout="cambiarImagen(this, 'img/polera-unfinished-legacy-university-1-jpg.avif')">
+             <h3 class="nombre-prenda">Polera Unfinished Legacy University Olivo</h3>
+             <p class="precio-prenda">$99.990</p>
+             <a href="https://artmob.cl/shop/polera-unfinished-legacy-university-olivo/" class="ver-mas-detalles">Ver más detalles</a>
+    </div>
+    <div class="prenda" data-tipo="p">
+        <img src="img/polera-yeezy-gap-balenciaga-negra-f.png"
+             alt="Prenda 12" 
+             class="imagen-prenda" 
+             onmouseover="cambiarImagen(this, 'img/polera-yeezy-gap-balenciaga-negra.png')" 
+             onmouseout="cambiarImagen(this, 'img/polera-yeezy-gap-balenciaga-negra-f.png')">
+             <h3 class="nombre-prenda">Polera Yeezy x Gap x Balenciaga 3/4 Dove Negra</h3>
+             <p class="precio-prenda">$99.990</p>
+             <a href="https://artmob.cl/shop/polera-yeezy-x-gap-x-balenciaga-3-4-dove-negra/" class="ver-mas-detalles">Ver más detalles</a>
+    </div>
+    <div class="prenda" data-tipo="pant">
+        <img src="img/Baggy-Cargo-Pants-Washed-Olive-3_1296x.webp"
+             alt="Prenda 13" 
+             class="imagen-prenda" 
+             onmouseover="cambiarImagen(this, 'img/Baggy-Cargo-Pants-Washed-Olive-4_1296x.webp')" 
+             onmouseout="cambiarImagen(this, 'img/Baggy-Cargo-Pants-Washed-Olive-3_1296x.webp')">
+             <h3 class="nombre-prenda">Pantalon MNML Baggy Cargo Pants Verde</h3>
+             <p class="precio-prenda">$79.990</p>
+             <a href="https://artmob.cl/shop/pantalon-mnml-baggy-cargo-pants-verde/" class="ver-mas-detalles">Ver más detalles</a>
+    </div>
+    <div class="prenda" data-tipo="pant">
+        <img src="img/Ultra-Baggy-Cargo-Pants-Black-3_1296x.webp"
+             alt="Prenda 14" 
+             class="imagen-prenda" 
+             onmouseover="cambiarImagen(this, 'img/Ultra-Baggy-Cargo-Pants-Black-8_1296x.webp')" 
+             onmouseout="cambiarImagen(this, 'img/Ultra-Baggy-Cargo-Pants-Black-3_1296x.webp')">
+             <h3 class="nombre-prenda">Pantalon MNML Ultra Baggy Cargo Pants Negro</h3>
+             <p class="precio-prenda">$79.990</p>
+             <a href="https://artmob.cl/shop/pantalon-mnml-ultra-baggy-cargo-pants-negro/" class="ver-mas-detalles">Ver más detalles</a>
+    </div>
+    <div class="prenda" data-tipo="pant">
+        <img src="img/cargo-corteiz-camo-cafe-22-jpg.avif"
+             alt="Prenda 15" 
+             class="imagen-prenda" 
+             onmouseover="cambiarImagen(this, 'img/cargo-corteiz-camo-cafe-22-jpg.avif')" 
+             onmouseout="cambiarImagen(this, 'img/cargo-corteiz-camo-cafe-22-jpg.avif')">
+             <h3 class="nombre-prenda">Pantalon Corteiz Cargo Guerillaz Cafe</h3>
+             <p class="precio-prenda">$229.990</p>
+             <a href="https://artmob.cl/shop/pantalon-corteiz-cargo-guerillaz-cafe/" class="ver-mas-detalles">Ver más detalles</a>
+    </div>
+    <div class="prenda" data-tipo="pol">
+        <img src="img/poleron-huf-city-GRIS-1.jpg"
+             alt="Prenda 16" 
+             class="imagen-prenda" 
+             onmouseover="cambiarImagen(this, 'img/pol-gris-b.webp')" 
+             onmouseout="cambiarImagen(this, 'img/poleron-huf-city-GRIS-1.jpg')">
+             <h3 class="nombre-prenda">Poleron HUF Swish Gris</h3>
+             <p class="precio-prenda">$59.990</p>
+             <a href="https://artmob.cl/shop/poleron-huf-swish-gris/" class="ver-mas-detalles">Ver más detalles</a>
+    </div>
+    <div class="prenda" data-tipo="pol">
+        <img src="img/poleron-huf-city-negro-1.jpg"
+             alt="Prenda 17" 
+             class="imagen-prenda" 
+             onmouseover="cambiarImagen(this, 'img/pol-negro-b.webp')" 
+             onmouseout="cambiarImagen(this, 'img/poleron-huf-city-negro-1.jpg')">
+             <h3 class="nombre-prenda">Poleron HUF Swish Negro</h3>
+             <p class="precio-prenda">$59.990</p>
+             <a href="https://artmob.cl/shop/poleron-huf-swish-negro/" class="ver-mas-detalles">Ver más detalles</a>
+    </div>
+    <div class="prenda" data-tipo="acc">
+        <img src="img/pack-calcetas-supreme-black-negra.png"
+             alt="Prenda 18" 
+             class="imagen-prenda" 
+             onmouseover="cambiarImagen(this, 'img/pack-calcetas-supreme-black-negra.png')" 
+             onmouseout="cambiarImagen(this, 'img/pack-calcetas-supreme-black-negra.png')">
+             <h3 class="nombre-prenda">Calcetines Supreme Negros</h3>
+             <p class="precio-prenda">$54.990</p>
+             <a href="https://artmob.cl/shop/calcetines-supreme-hanes-crew-socks-pack-x4-negros/" class="ver-mas-detalles">Ver más detalles</a>
+    </div>
+    <div class="prenda" data-tipo="acc">
+        <img src="img/gorra-huf-jersey-1.jpg"
+             alt="Prenda 19" 
+             class="imagen-prenda" 
+             onmouseover="cambiarImagen(this, 'img/gorra-huf-jersey-2.jpg')" 
+             onmouseout="cambiarImagen(this, 'img/gorra-huf-jersey-1.jpg')">
+             <h3 class="nombre-prenda">Gorra HUF H Star Blanca</h3>
+             <p class="precio-prenda">$12.990</p>
+             <a href="https://artmob.cl/shop/gorra-huf-h-star-blanca/" class="ver-mas-detalles">Ver más detalles</a>
+    </div>
+    <div class="prenda" data-tipo="acc">
+        <img src="img/gorra-huf-paradox-beige-1.png"
+             alt="Prenda 20" 
+             class="imagen-prenda" 
+             onmouseover="cambiarImagen(this, 'img/gorra-huf-paradox-beige-2.png')" 
+             onmouseout="cambiarImagen(this, 'img/gorra-huf-paradox-beige-1.png')">
+             <h3 class="nombre-prenda">Gorra HUF Classic H Paradox Beige</h3>
+             <p class="precio-prenda">$29.990</p>
+             <a href="https://artmob.cl/shop/gorra-huf-classic-h-paradox-beige/" class="ver-mas-detalles">Ver más detalles</a>
+    </div>
+    <div class="prenda" data-tipo="acc">
+        <img src="img/gorra-vsa-celeste-logo-swanlogo-1.jpg"
+             alt="Prenda 21" 
+             class="imagen-prenda" 
+             onmouseover="cambiarImagen(this, 'img/gorra-vsa-celeste-logoswan-logo-2.jpg')" 
+             onmouseout="cambiarImagen(this, 'img/gorra-vsa-celeste-logo-swanlogo-1.jpg')">
+             <h3 class="nombre-prenda">Snapback VSA Celeste Trash</h3>
+             <p class="precio-prenda">$23.990</p>
+             <a href="https://artmob.cl/shop/snapback-vsa-sky-trash/" class="ver-mas-detalles">Ver más detalles</a>
+    </div>
+    <div class="prenda" data-tipo="acc">
+        <img src="img/boston-red-sox-59.fifty-cream-pink-rosa-1.png"
+             alt="Prenda 22" 
+             class="imagen-prenda" 
+             onmouseover="cambiarImagen(this, 'img/boston-red-sox-59.fifty-cream-pink-rosa-1.png')" 
+             onmouseout="cambiarImagen(this, 'img/boston-red-sox-59.fifty-cream-pink-rosa-1.png')">
+             <h3 class="nombre-prenda">Gorra New Era 59 Fifty Boston Red Sox Seam Stitch Crema</h3>
+             <p class="precio-prenda">$52.990</p>
+             <a href="https://artmob.cl/shop/gorra-new-era-59-fifty-boston-red-sox-seam-stitch-crema/" class="ver-mas-detalles">Ver más detalles</a>
+    </div>
+    </div>
+    <script src="notas.js"></script>
+</body>
+</html>
+
